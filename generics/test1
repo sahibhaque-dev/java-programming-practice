@@ -1,0 +1,58 @@
+package lab8_gen;
+
+import java.util.*;
+
+public class task1 {
+
+    public static void main(String[] args) {
+
+        int a = 5;
+        Integer b = a;   // autoboxing: int -> Integer
+
+        System.out.println("the number is: " + b);
+
+        ArrayList sahib = new ArrayList();
+
+        ArrayList sahib2 = new ArrayList();
+        sahib2.add("Apple");
+        sahib2.add("Banana");
+        //void add(int index, Object o)
+        sahib2.add(1, "Mango");
+        System.out.println(sahib2);
+        //Object get(int index)
+        System.out.println(sahib2.get(1));
+        //Object set(int index, Object o)
+        System.out.println("replace item : "+sahib2.set(0, "biryani"));
+        System.out.println(sahib2);
+        Object  removed = sahib2.remove(1); 
+        System.out.println("remove item : "+removed);
+        System.out.println("new list : "+sahib2);
+        sahib2.add("jhal_muri");
+        sahib2.add("ghee");
+        sahib2.add("nimki");
+        System.out.println("new list : "+sahib2);
+        System.out.println(sahib2.size());
+        
+        ArrayList <String> sahib3 = new ArrayList<>();
+        
+        sahib3.add("hello");
+        sahib3.add("sahib");
+         ArrayList <Integer> sahib4 = new ArrayList<>();
+         sahib4.add(521);
+         sahib4.add(555);
+         System.out.println("before:"+sahib4);
+
+         sahib4.set(1,564555);
+         System.out.println(sahib4);
+         sahib4.remove(Integer.valueOf(521));
+         
+        
+        
+        
+        
+
+    
+    
+    
+    }
+}
