@@ -1,0 +1,25 @@
+
+class sahib2 extends Thread {
+
+    public void run() {
+
+        for (int i =1 ; i<=3;i++){
+            
+            System.out.println("the number is : "+i);
+        }
+
+    }
+
+}
+
+public class test4{
+
+    public static void main(String[] args) throws InterruptedException {
+        sahib2 s = new sahib2();
+        System.out.println("is starring is thread ");
+        s.start();
+        //s.join();
+        System.out.println("ending  " );
+
+    }
+}
