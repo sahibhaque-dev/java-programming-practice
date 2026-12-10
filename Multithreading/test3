@@ -1,0 +1,22 @@
+
+class sahib extends Thread {
+
+    public void run() {
+
+        System.out.println("runing my show ");
+
+    }
+
+}
+
+public class test3 {
+
+    public static void main(String[] args) throws InterruptedException {
+        sahib s = new sahib();
+        System.out.println("befor : " + s.isAlive());
+        s.start();
+        s.join();
+        System.out.println("after  : " + s.isAlive());
+
+    }
+}
